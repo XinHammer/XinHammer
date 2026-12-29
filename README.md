@@ -4,7 +4,7 @@
 
 **把时间还给热爱 · Time for Your Passion**
 
-新大锤创新（XinHammer）开源主页 · 专注 AI 工具、效率软件与桌面/跨端工程实践
+新大锤创新（XinHammer）开源主页 · 专注 AI 工具、极速原生软件与桌面/跨端工程实践
 
 [![Website](https://img.shields.io/badge/Website-xinhammer.cn-2563EB?style=for-the-badge)](https://xinhammer.cn)
 [![GitHub](https://img.shields.io/badge/GitHub-@XinHammer-111827?style=for-the-badge&logo=github)](https://github.com/XinHammer)
@@ -17,11 +17,20 @@
 
 你好，我是 **大锤**，来自 **新大锤创新（XinHammer）**。
 
-我们相信好的工具应该安静、克制、拿来就能用，把重复琐碎交给代码和 AI，**把时间还给热爱**。这个 GitHub 账号用来持续开源我们打磨过、真正好用的工具与工程组件。
+我们相信好的工具应该安静、克制、拿来就能用，把重复琐碎交给代码和 AI，**把时间还给热爱**。这个 GitHub 账号用来持续开源我们打磨过、真正好用的工具和工程组件。
 
 ---
 
 ## 精选开源项目 / Featured Open Source
+
+### [大锤看图 · Dachui Photo](https://github.com/XinHammer/dachui-photo)
+
+> 29.1ms 极速冷启动、1.53 MB 便携包、100% 纯原生 Rust + Direct2D Windows 看图、截图标注与离线 OCR 工作流神器
+
+- **极致性能**：安装后冷启动 **29.1 ms**（首版实测 41.2 ms）、50 次方向键连切 **4.48 ms/张**、万张图片目录首图可见 **33.1 ms**，零 Electron、零 WebView、零遥测
+- **一站式视觉工作流**：深浅双主题纯净画布、擂台双图对比、`Ctrl+K` 快捷命令、7×7 吸色放大镜、`F1` 全局截图与 6 件套矢量标注、原生离线 Win11 OCR、高颜值汇报套壳、去 EXIF 压缩、并排拼图与单页 PDF 导出
+- **技术栈**：`Rust` · `Win32` · `Direct2D` · `DirectWrite` · `WinRT OCR`
+- **开源协议**：MIT · [查看源码](https://github.com/XinHammer/dachui-photo) · [下载 v1.0.0](https://github.com/XinHammer/dachui-photo/releases/tag/v1.0.0)
 
 ### [Orca Vertical Studio](https://github.com/XinHammer/orca-vertical-studio)
 
