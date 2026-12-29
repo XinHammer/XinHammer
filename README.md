@@ -25,10 +25,10 @@
 
 ### [大锤看图 · Dachui Photo](https://github.com/XinHammer/dachui-photo)
 
-> 29.1ms 极速冷启动、1.56 MB 便携包、100% 纯原生 Rust + Direct2D Windows 看图、截图标注与离线 OCR 工作流神器
+> 29.1ms 极速冷启动、1.57 MB 便携包、100% 纯原生 Rust + Direct2D Windows 看图、截图标注与离线 OCR 工作流神器
 
 - **极致性能**：安装后冷启动 **29.1 ms**（首版实测 41.2 ms）、50 次方向键连切 **4.48 ms/张**、万张图片目录首图可见 **33.1 ms**，零 Electron、零 WebView、零遥测
-- **一站式视觉工作流**：深浅双主题纯净画布、擂台双图对比、`Ctrl+K` 快捷命令、7×7 吸色放大镜、关窗常驻托盘与双层热键冲突智能接管、随处可进设置界面与 12 项快捷键按键直录自定义、`Alt+A` 全局截图 / `Alt+S` 滚动长截图（贴边实时预览窗 + 平滑滚动等帧与 0px 吸顶防重影拼接）与 6 件套矢量标注、原生离线 Win11 OCR、高颜值汇报套壳、去 EXIF 压缩、并排拼图与单页 PDF 导出
+- **一站式视觉工作流**：深浅双主题纯净画布、擂台双图对比、`Ctrl+K` 快捷命令、7×7 吸色放大镜、关窗常驻托盘与双层热键冲突智能接管、随处可进设置界面与 12 项快捷键按键直录自定义、`Alt+A` 全局截图 / `Alt+S` 滚动长截图（贴边实时预览窗 + 全屏浏览器滚动条轨屏蔽防黑块与 `position:sticky` 随滚动画零重复拼接）与 6 件套矢量标注、原生离线 Win11 OCR、高颜值汇报套壳、去 EXIF 压缩、并排拼图与单页 PDF 导出
 - **技术栈**：`Rust` · `Win32` · `Direct2D` · `DirectWrite` · `WinRT OCR`
 - **开源协议**：MIT · [查看源码](https://github.com/XinHammer/dachui-photo) · [下载 v1.0.0](https://github.com/XinHammer/dachui-photo/releases/tag/v1.0.0)
 
