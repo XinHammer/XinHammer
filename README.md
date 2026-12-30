@@ -50,14 +50,14 @@
 - **技术栈**：`TypeScript` · `Node.js >=22.13` · `node:sqlite` · `Docker`
 - **开源协议**：MIT · [查看源码](https://github.com/XinHammer/personal-life-os) · [Release v1.0.0](https://github.com/XinHammer/personal-life-os/releases/tag/v1.0.0)
 
-### [Orca Vertical Studio](https://github.com/XinHammer/orca-vertical-studio)
+### [Orca Vertical Studio v2.0](https://github.com/XinHammer/orca-vertical-studio)
 
-> 固定在 Windows 10/11 横/竖屏桌面上的多智能体实时工位与硬件中控台
+> 固定在 Windows 10/11 横/竖屏桌面上的多智能体实时工位与硬件中控台（L0 总参谋座舱 · 实时协作流转图 · 2×3 全景工位与待拍板收件箱）
 
-- **核心能力**：Win32 原生桌面硬钉（按 `Win + D` 不消失）、横竖屏自适应与多屏混合 DPI 清晰渲染、CPU/内存/GPU/磁盘语义健康环、AI 员工实时协作组织树
-- **开箱即用**：内置本地 Orca 直连（点击直达对话）与中/英文零依赖演示模式，支持 AI 一句话一键安装
+- **v2.0 核心升级**：新增曜石黑金 L0 总参谋座舱、纯只读实时协作流转图（发光贝塞尔连线）、实时进展 6 联卡、严格 2×3 六等分全景网格 + 高优「待拍板 · 今日交差」收件箱、56×56 矢量天气大图标、5 点滑动平滑 CPU 环与可选热刷新随手清单（`--memo`）
+- **开箱即用**：Win32 原生桌面硬钉（按 `Win + D` 不消失）、横/竖屏与多屏混 DPI 1:1 渲染、内置本地 Orca 直连（点击直达对话）与中/英文零依赖演示模式，支持 AI 一句话一键安装
 - **技术栈**：`Python` · `PySide6` · `Win32 API` · `PowerShell`
-- **开源协议**：MIT · [查看源码](https://github.com/XinHammer/orca-vertical-studio)
+- **开源协议**：MIT · [查看源码](https://github.com/XinHammer/orca-vertical-studio) · [Release v2.0.0](https://github.com/XinHammer/orca-vertical-studio/releases/tag/v2.0.0)
 
 ---
 
