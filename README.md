@@ -32,6 +32,15 @@
 - **技术栈**：`Rust` · `Win32` · `Direct2D` · `DirectWrite` · `WinRT OCR`
 - **开源协议**：MIT · [查看源码](https://github.com/XinHammer/dachui-photo) · [下载 v1.0.0](https://github.com/XinHammer/dachui-photo/releases/tag/v1.0.0)
 
+### [Personal Life OS & AI Field Guide](https://github.com/XinHammer/personal-life-os)
+
+> 零运行时依赖（Node.js >=22.13 + 内置 SQLite），整合 `/life` 4 卡个人生活面板、`/guide` 暖米纸 AI 指令规范手册、自动 Markdown 索引器与纯 `GET` 只读 Agent 接口
+
+- **零依赖自托管**：生产环境零外部 npm 包、单文件原生 `node:sqlite`，内置多阶段非 root `Dockerfile` 与 `docker-compose.yml` 一键部署
+- **克制高效体验**：桌面端与 390px 移动端零溢出自适应，支持 `/` 快捷检索、Spec Reader 全文阅读、单主人本地登录门禁与 Token 隔离的只读 Agent 摘要接口
+- **技术栈**：`TypeScript` · `Node.js >=22.13` · `node:sqlite` · `Docker`
+- **开源协议**：MIT · [查看源码](https://github.com/XinHammer/personal-life-os) · [Release v1.0.0](https://github.com/XinHammer/personal-life-os/releases/tag/v1.0.0)
+
 ### [Orca Vertical Studio](https://github.com/XinHammer/orca-vertical-studio)
 
 > 固定在 Windows 10/11 横/竖屏桌面上的多智能体实时工位与硬件中控台
